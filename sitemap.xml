@@ -21,5 +21,10 @@
       <image:title>Anthropic и OpenAI о криптографии</image:title>
       <image:caption>Совместное заявление о постквантовых стандартах</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://antonovvladimirchebara-debug.github.io/f1h-journalist/media/card4_digest.png</image:loc>
+      <image:title>Четыре новости ИИ: Amazon Ergo, MiniMax M4</image:title>
+      <image:caption>Дайджест: открытые веса, постквантовая криптография и агент Apple</image:caption>
+    </image:image>
   </url>
 </urlset>
