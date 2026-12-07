@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://antonovvladimirchebara-debug.github.io/f1h-journalist/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://antonovvladimirchebara-debug.github.io/f1h-journalist/media/card1_openai.png</image:loc>
+      <image:title>OpenAI dots в ChatGPT Plus</image:title>
+      <image:caption>Проактивный ассистент OpenAI доступен по всему миру</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://antonovvladimirchebara-debug.github.io/f1h-journalist/media/card2_gemini.png</image:loc>
+      <image:title>Gemini 4 Live и Live Translate</image:title>
+      <image:caption>Модели Google DeepMind для реального времени</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://antonovvladimirchebara-debug.github.io/f1h-journalist/media/card3_safety.png</image:loc>
+      <image:title>Anthropic и OpenAI о криптографии</image:title>
+      <image:caption>Совместное заявление о постквантовых стандартах</image:caption>
+    </image:image>
+  </url>
+</urlset>
