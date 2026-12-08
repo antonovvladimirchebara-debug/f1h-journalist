@@ -41,9 +41,10 @@
 </header>
 
 <article>
-  <h2>Post-quantum SSH on the Hub</h2>
-  <img src="media/card_post_quantum_ssh_on_the_.png" alt="Post-quantum SSH on the Hub">
-  <p></p>
+  <h2>Хаб научился шифроваться на квантовый век вперёд</h2>
+  <img src="media/card_post_quantum_ssh_on_the_.png" alt="Хаб научился шифроваться на квантовый век вперёд">
+  <p>Обычный SSH обходится RSA или Ed25519: трафик можно записать в архив и расшифровать позже, когда появится мощный квантовый компьютер. Схема «собери сейчас — расшифруй потом» давно не футурология: корпоративные секреты и чекпоинты моделей — осязаемый актив. Поэтому 5 декабря OpenAI и Anthropic <a href="https://www.anthropic.com/news/joint-statement-cryptography">нашли уязвимости</a> в нынешней криптографии и ускорили миграцию, а Hugging Face не стал ждать: 9 декабря hf.co, ssh.hf.space и ssh.hf.jobs сменят ключи и включат гибридный обмен mlkem768x25519 (ML-KEM-768 + X25519). Логика здравая: соединение живёт, пока держит хотя бы одна нога, — новая математика не может сделать защиту слабее старой. Вывод прикладной: обновите known_hosts и OpenSSH, иначе git push остановится с «REMOTE HOST IDENTIFICATION HAS CHANGED», а «принять» новый ключ без сверки отпечатка — уже риск.</p>
+  <a class="tg-link" href="https://t.me/F1H_journalist/13">Читать пост в Telegram</a>
   <div class="src">Первоисточник: <a href="https://huggingface.co/blog/ssh-post-quantum">Hugging Face</a></div>
 </article>
 
