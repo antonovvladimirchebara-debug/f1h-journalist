@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Synth Labs</title>
+  <rect width="64" height="64" rx="10" fill="#0B0F19"/>
+  <path fill="#22D3EE" fill-rule="evenodd" d="M32 2L62 32L32 62L2 32ZM32 15.5L48.5 32L32 48.5L15.5 32Z"/>
+  <path fill="#F9FAFB" d="M32 23.5L40.5 32L32 40.5L23.5 32Z"/>
+</svg>

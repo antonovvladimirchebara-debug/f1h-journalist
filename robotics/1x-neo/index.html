@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Домашний гуманоид 1X NEO: цена, ТТХ и главная деталь | Техно-радар @F1H_journalist</title>
-  <meta name="description" content="1X NEO — домашний гуманоид: 30 кг, до 4 ч автономной работы, $20 000 или $499/мес. Первые отгрузки в Калифорнии. Цена, характеристики и одна деталь, которая меняет всё.">
+  <title>Домашний гуманоид 1X NEO: цена, ТТХ и главная деталь — Synth Labs | ИИ и технологии</title>
+  <meta name="description" content="1X NEO — домашний гуманоид: 30 кг, до 4 ч автономной работы, $20 000 или $499/мес. Первые отгрузки в Калифорнии. Обзор от Synth Labs.">
   <link rel="canonical" href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Домашний гуманоид 1X NEO: цена, ТТХ и главная деталь">
   <meta property="og:description" content="30 кг, до 4 ч, $20 000 / $499 мес. Первые отгрузки в Калифорнии — разбор характеристик.">
   <meta property="og:image" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/1x-neo-shorts-preview.png">
   <meta property="og:url" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/">
-  <meta property="og:site_name" content="F1H_journalist · Техно-радар">
+  <meta property="og:site_name" content="Synth Labs | ИИ и технологии">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
@@ -20,16 +21,22 @@
     "headline": "Домашний гуманоид 1X NEO вышел к первым покупателям в Калифорнии: цена, ТТХ и главная деталь",
     "datePublished": "2026-12-30",
     "image": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/1x-neo-shorts-preview.png",
-    "author": {"@type": "Organization", "name": "F1H_journalist", "url": "https://t.me/F1H_journalist"},
-    "publisher": {"@type": "Organization", "name": "F1H_journalist"}
+    "author": {"@type": "Organization", "name": "Synth Labs", "url": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/"},
+    "publisher": {"@type": "Organization", "name": "Synth Labs | ИИ и технологии"}
   }
   </script>
+  <script>(function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}})();</script>
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <p class="subtitle"><a href="../../">← Техно-радар</a> · Роботы и Physical AI</p>
+  <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему"></button>
+  <a class="brand" href="../../">
+    <img src="../../assets/img/logo.svg" alt="Synth Labs" width="36" height="36">
+    <span class="brand-name">◆ Synth Labs</span>
+  </a>
+  <p class="subtitle"><a href="../../">← Все выпуски</a> · Роботы и Physical AI</p>
   <h1>Домашний гуманоид 1X NEO вышел к первым покупателям</h1>
 </header>
 
@@ -74,7 +81,7 @@
     </div>
 
     <div class="cta-row">
-      <a href="https://t.me/F1H_journalist" class="cta-btn cta-tg">✈ Telegram · @F1H_journalist</a>
+      <a href="https://t.me/F1H_journalist" class="cta-btn cta-tg">✈ Telegram · Synth Labs</a>
       <a href="https://max.ru/channel_SynthLabs" class="cta-btn cta-max">M · MAX · Synth Labs</a>
     </div>
 
@@ -83,8 +90,30 @@
 </div>
 
 <footer class="site-footer">
-  © 2026 <a href="https://t.me/F1H_journalist">@F1H_journalist</a> · <a href="https://max.ru/channel_SynthLabs">MAX · Synth Labs</a> · <a href="../../">Техно-радар</a>
+  © 2026 ◆ Synth Labs | ИИ и технологии · <a href="https://t.me/F1H_journalist">Telegram</a> · <a href="https://max.ru/channel_SynthLabs">MAX</a> · <a href="../../">Все выпуски</a>
 </footer>
 
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  function getEffective() {
+    var stored = document.documentElement.getAttribute('data-theme');
+    if (stored) return stored;
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  }
+  function update() {
+    btn.textContent = getEffective() === 'dark' ? '\u2600\uFE0F' : '\uD83C\uDF19';
+    btn.setAttribute('aria-label', getEffective() === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+  }
+  btn.addEventListener('click', function() {
+    var next = getEffective() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    update();
+  });
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', update);
+  update();
+})();
+</script>
 </body>
 </html>

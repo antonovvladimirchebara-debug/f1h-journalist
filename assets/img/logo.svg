@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Synth Labs</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.20"/>
+      <stop offset="0.35" stop-color="#06B6D4" stop-opacity="0.11"/>
+      <stop offset="0.7" stop-color="#06B6D4" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="contour" x1="104" y1="104" x2="408" y2="408" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0B0F19"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <path fill="url(#contour)" fill-rule="evenodd" d="M256 104L408 256L256 408L104 256ZM256 122L390 256L256 390L122 256Z"/>
+  <path fill="url(#contour)" fill-rule="evenodd" d="M256 140L372 256L256 372L140 256ZM256 150L362 256L256 362L150 256Z"/>
+  <path fill="#67E8F9" d="M256 188L324 256L256 324L188 256Z"/>
+  <path fill="#ECFEFF" d="M256 188L256 256L188 256Z"/>
+  <path fill="#A5F3FC" d="M256 188L324 256L256 256Z"/>
+  <path fill="#22D3EE" d="M324 256L256 324L256 256Z"/>
+  <path fill="#67E8F9" d="M256 324L188 256L256 256Z"/>
+</svg>
