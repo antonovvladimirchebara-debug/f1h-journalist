@@ -1,0 +1,81 @@
+<!-- КОНФИГУРАЦИЯ ССЫЛОК (обновить в одном месте) -->
+<!-- TG_URL: https://t.me/F1H_journalist -->
+<!-- MAX_URL: https://max.ru/ -->
+<!-- MAX_CHANNEL_NAME: Synth Labs -->
+<!-- PAGES_URL: https://antonovvladimirchebara-debug.github.io/f1h-journalist/ -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/svg/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/svg/hero-light.svg">
+    <img src="assets/svg/hero-dark.svg" alt="Технологии будущего — уже сегодня | Открытый техно-радар 2026–2027" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://t.me/F1H_journalist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-telegram-light.svg"><img src="assets/svg/btn-telegram-dark.svg" alt="Подписаться в Telegram · @F1H_journalist" height="44"></picture></a>&nbsp;&nbsp;
+  <a href="https://max.ru/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-max-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-max-light.svg"><img src="assets/svg/btn-max-dark.svg" alt="Читать в MAX · Synth Labs" height="44"></picture></a>&nbsp;&nbsp;
+  <a href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-pages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-pages-light.svg"><img src="assets/svg/btn-pages-dark.svg" alt="Открыть интерактивную витрину" height="44"></picture></a>
+</p>
+
+---
+
+## Главное за неделю · 30 декабря 2026
+
+| # | Тема | Ключевые цифры | Тизер | Ссылки |
+|:-:|------|---------------|-------|--------|
+| 1 | **Домашний гуманоид 1X NEO** | 30 кг · до 4 ч · $20 000 / $499 мес. | Первые отгрузки в Калифорнии — и одна деталь, которая меняет всё | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/) · [TG](https://t.me/F1H_journalist) |
+| 2 | **CES 2027 — 5 технологий** | 4 500+ экспонентов · +74% робототехника | Agentic Zone, Waymo, Digital Health Hub, локальный ИИ < 10 Вт | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/ces-2027/) · [TG](https://t.me/F1H_journalist) |
+| 3 | **Семаглутид +12% к жизни мышей** | 742 → 834 дня · UC Berkeley · Nature | Память и глюкоза лучше дефицита калорий — но это пока мыши | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/biotech/semaglutide-uc-berkeley/) · [TG](https://t.me/F1H_journalist) |
+
+---
+
+## Рубрики канала
+
+| Рубрика | Доля | Что внутри |
+|---------|:----:|------------|
+| 🤖 Роботы и Physical AI | 25% | Гуманоиды, дроны, промышленная автоматизация |
+| 🧠 Прикладной ИИ и агенты | 25% | LLM, мультимодальные модели, AI-агенты, автоматизация |
+| 🚗 Автотехнологии и гаджеты | 20% | EV, автопилоты, CES, потребительская электроника |
+| 🧬 Биотех, медицина и долголетие | 15% | GLP-1, генная терапия, нейроинтерфейсы |
+| 🚀 Космос и большая наука | 15% | SpaceX, термоядерная энергетика, квантовые вычисления |
+
+---
+
+## Трекер гуманоидов (краткий срез)
+
+| Робот | Компания | Масса | Автономность | Цена / аренда | Статус (дек. 2026) |
+|-------|----------|:-----:|:------------:|:-------------:|-------------------|
+| **NEO** | 1X Technologies | 30 кг | до 4 ч | $20 000 / $499 мес. | Первые отгрузки в Калифорнии |
+| **Optimus Gen 3** | Tesla | ~73 кг | — | Анонс 2025–2026 | Пилотные тесты на фабриках |
+| **Atlas** | Boston Dynamics | ~89 кг | ~1 ч | Не продаётся | B2B-пилоты |
+| **Figure 02** | Figure AI | ~60 кг | — | — | Корпоративный пилот BMW |
+| **Digit** | Agility Robotics | ~65 кг | — | Лизинг | Склады Amazon |
+
+> Видео-шортсы с русскими субтитрами и ежедневные обновления — в [Telegram](https://t.me/F1H_journalist) и [MAX · Synth Labs](https://max.ru/).
+
+---
+
+> [!TIP]
+> **Почему стоит подписаться?** В Telegram и MAX новости и шортсы выходят **ежедневно и раньше**, чем на витрине. Подписывайтесь: [Telegram @F1H_journalist](https://t.me/F1H_journalist) · [MAX · Synth Labs](https://max.ru/).
+
+> [!IMPORTANT]
+> **Научный дисклеймер (биотех).** Результаты исследований на животных не переносятся автоматически на человека. Любые препараты (включая семаглутид) назначаются только врачом. Канал предоставляет научно-популярную информацию, а не медицинские рекомендации.
+
+---
+
+## О проекте
+
+**Технологии будущего, которые уже меняют жизнь** — открытый техно-радар и SEO-витрина для новостного канала [@F1H_journalist](https://t.me/F1H_journalist).
+
+- **GitHub Pages:** [Интерактивная витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/) с тизерами, цифрами и сравнительными таблицами.
+- **Telegram:** [t.me/F1H_journalist](https://t.me/F1H_journalist) — ежедневные новости, полные разборы, вертикальные шортсы 15–30 сек с русскими субтитрами, «молнии» из X.
+- **MAX:** [Synth Labs](https://max.ru/) — параллельный канал с эксклюзивным контентом.
+
+Сайт использует только статический HTML/CSS без внешних CDN и JavaScript-фреймворков. Все данные собраны из первоисточников с указанием ссылок.
+
+---
+
+<p align="center">
+  <sub>© 2026 @F1H_journalist · Все права защищены · <a href="https://t.me/F1H_journalist">Telegram</a> · <a href="https://max.ru/">MAX</a></sub>
+</p>
