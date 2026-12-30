@@ -144,8 +144,11 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
   border-radius: 28px;
   font-weight: 600;
   font-size: .95rem;
+  line-height: 1.2;
+  min-height: 48px;
   color: #fff;
   text-decoration: none;
+  white-space: nowrap;
   transition: transform .2s, box-shadow .2s;
 }
 .cta-btn:hover {
@@ -160,6 +163,10 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 .cta-max {
   background: linear-gradient(135deg, #7C3AED, #6D28D9);
   box-shadow: 0 4px 14px rgba(124, 58, 237, .4);
+}
+.cta-vk {
+  background: linear-gradient(135deg, #2688EB, #0077FF);
+  box-shadow: 0 4px 14px rgba(0, 119, 255, .4);
 }
 .cta-pages {
   background: linear-gradient(135deg, #22D3EE, #06B6D4);
