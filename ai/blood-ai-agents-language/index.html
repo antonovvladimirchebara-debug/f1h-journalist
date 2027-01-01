@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blood от Anomaly: системный язык программирования для ИИ-агентов</title>
+  <meta name="description" content="Anomaly открыла системный язык Blood для ИИ-агентов: свыше 25 тысяч звёзд на GitHub за неделю, проверка правки в 3,6 млн строк за 0,2 секунды.">
+  <link rel="canonical" href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/blood-ai-agents-language/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Blood от Anomaly: системный язык программирования для ИИ-агентов">
+  <meta property="og:description" content="Anomaly открыла системный язык Blood для ИИ-агентов: свыше 25 тысяч звёзд на GitHub за неделю, проверка правки в 3,6 млн строк за 0,2 секунды.">
+  <meta property="og:image" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/blood-ai-agents-language.png">
+  <meta property="og:url" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/blood-ai-agents-language/">
+  <meta property="og:site_name" content="Synth Labs | ИИ и технологии">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Blood от Anomaly: системный язык программирования для ИИ-агентов",
+    "datePublished": "2027-01-01",
+    "image": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/blood-ai-agents-language.png",
+    "author": {"@type": "Organization", "name": "Synth Labs", "url": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/"},
+    "publisher": {"@type": "Organization", "name": "Synth Labs", "url": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/"},
+    "mainEntityOfPage": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/blood-ai-agents-language/"
+  }
+  </script>
+  <script>(function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}})();</script>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему"></button>
+  <a class="brand" href="../../">
+    <img src="../../assets/img/logo.svg" alt="Synth Labs" width="36" height="36">
+    <span class="brand-name">◆ Synth Labs</span>
+  </a>
+  <p class="subtitle"><a href="../../">← Все выпуски</a> · Прикладной ИИ и агенты</p>
+  <h1>Blood от Anomaly: системный язык программирования для ИИ-агентов</h1>
+</header>
+
+<div class="wrap">
+
+  <div class="article-content">
+
+    <img src="../../assets/img/blood-ai-agents-language.png" alt="Blood от Anomaly: системный язык для ИИ-агентов" width="720" height="900" style="margin:24px auto">
+
+    <p>Языки программирования всегда делали под людей — теперь их начали проектировать под ИИ-агентов. Команда <strong>Anomaly</strong> (авторы OpenCode) открыла новый системный язык <strong>Blood</strong>, и за неделю он собрал свыше 25 тысяч звёзд на GitHub.</p>
+
+    <p>В Blood проверку разбили до отдельных функций: по замерам авторов, правка в компиляторе на 3,6 млн строк проверяется за 0,2 секунды. Пока это ранняя пре-альфа (0.0.28) без аудита безопасности и с замерами самих авторов.</p>
+
+    <div class="callout">
+      <strong>Полный разбор про Blood от Anomaly уже вышел в Telegram, MAX и VK.</strong><br>
+      Откройте разбор на удобной площадке Synth Labs.
+    </div>
+
+    <div class="cta-row">
+      <a href="https://t.me/F1H_journalist/33" class="cta-btn cta-tg">✈ Telegram · Synth Labs</a>
+      <a href="https://max.ru/channel_SynthLabs/AaLRWfpDX3A" class="cta-btn cta-max">M · MAX · Synth Labs</a>
+      <a href="https://vk.ru/clip869733202_456239066" class="cta-btn cta-vk">VK · Synth Labs</a>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  © 2026 ◆ Synth Labs · <a href="https://t.me/F1H_journalist">Telegram</a> | <a href="https://max.ru/channel_SynthLabs">MAX</a> | <a href="https://vk.ru/journalistpro">VK</a> · <a href="../../">Все выпуски</a>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  function getEffective() {
+    var stored = document.documentElement.getAttribute('data-theme');
+    if (stored) return stored;
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  }
+  function update() {
+    btn.textContent = getEffective() === 'dark' ? '\u2600\uFE0F' : '\uD83C\uDF19';
+    btn.setAttribute('aria-label', getEffective() === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+  }
+  btn.addEventListener('click', function() {
+    var next = getEffective() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    update();
+  });
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', update);
+  update();
+})();
+</script>
+</body>
+</html>
