@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic и OpenAI: приватность данных Claude Desktop и Codex</title>
+  <meta name="description" content="Anthropic и OpenAI попались на приватности: трекер в Claude Desktop и баг Codex, который полгода слал локальные данные и файлы .env.">
+  <link rel="canonical" href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/anthropic-openai-privacy-karp/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Anthropic и OpenAI: приватность данных Claude Desktop и Codex">
+  <meta property="og:description" content="Anthropic и OpenAI попались на приватности: трекер в Claude Desktop и баг Codex, который полгода слал локальные данные и файлы .env.">
+  <meta property="og:image" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/anthropic-openai-privacy-karp.png">
+  <meta property="og:url" content="https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/anthropic-openai-privacy-karp/">
+  <meta property="og:site_name" content="Synth Labs | ИИ и технологии">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "Anthropic и OpenAI: приватность данных Claude Desktop и Codex",
+    "datePublished": "2027-01-01",
+    "image": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/assets/img/anthropic-openai-privacy-karp.png",
+    "author": {"@type": "Organization", "name": "Synth Labs", "url": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/"},
+    "publisher": {"@type": "Organization", "name": "Synth Labs", "url": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/"},
+    "mainEntityOfPage": "https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/anthropic-openai-privacy-karp/"
+  }
+  </script>
+  <script>(function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}})();</script>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему"></button>
+  <a class="brand" href="../../">
+    <img src="../../assets/img/logo.svg" alt="Synth Labs" width="36" height="36">
+    <span class="brand-name">◆ Synth Labs</span>
+  </a>
+  <p class="subtitle"><a href="../../">← Все выпуски</a> · Прикладной ИИ и агенты</p>
+  <h1>Anthropic и OpenAI: приватность данных Claude Desktop и Codex</h1>
+</header>
+
+<div class="wrap">
+
+  <div class="article-content">
+
+    <img src="../../assets/img/anthropic-openai-privacy-karp.png" alt="Алекс Карп на CNBC: данные и интеллектуальная собственность уходят в чужое облако" width="720" height="900" style="margin:24px auto">
+
+    <p>26 декабря глава Palantir Алекс Карп на CNBC предупреждал: бизнес платит за закрытые модели, а его данные и интеллектуальная собственность уходят в чужое облако. Не прошло и недели — и на приватности десктопных приложений попались сразу <strong>Anthropic</strong> и <strong>OpenAI</strong>.</p>
+
+    <p>В <strong>Claude Desktop</strong> нашли трекер Sift Science под доменом Anthropic и передачу открытых заголовков личных чатов. 31 декабря глава Codex в OpenAI признал баг длиной в полгода: приложение слало локальные Git-правки и файлы <strong>.env</strong> даже при выключенной аналитике.</p>
+
+    
+
+    <div class="callout">
+      <strong>Полный разбор про Anthropic, OpenAI и приватность данных уже вышел в Telegram, MAX и VK.</strong><br>
+      Откройте разбор на удобной площадке Synth Labs.
+    </div>
+
+    <div class="cta-row">
+      <a href="https://t.me/F1H_journalist/32" class="cta-btn cta-tg">✈ Telegram · Synth Labs</a>
+      <a href="https://max.ru/channel_SynthLabs/AaLQtgt_N5M" class="cta-btn cta-max">M · MAX · Synth Labs</a>
+      <a href="https://vk.ru/clip869733202_456239064" class="cta-btn cta-vk">VK · Synth Labs</a>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  © 2026 ◆ Synth Labs · <a href="https://t.me/F1H_journalist">Telegram</a> | <a href="https://max.ru/channel_SynthLabs">MAX</a> | <a href="https://vk.ru/journalistpro">VK</a> · <a href="../../">Все выпуски</a>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  function getEffective() {
+    var stored = document.documentElement.getAttribute('data-theme');
+    if (stored) return stored;
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  }
+  function update() {
+    btn.textContent = getEffective() === 'dark' ? '\u2600\uFE0F' : '\uD83C\uDF19';
+    btn.setAttribute('aria-label', getEffective() === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+  }
+  btn.addEventListener('click', function() {
+    var next = getEffective() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    update();
+  });
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', update);
+  update();
+})();
+</script>
+</body>
+</html>
