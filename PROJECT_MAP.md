@@ -20,6 +20,7 @@ f1h-journalist/
 ├── ai/qwen-audio-4-alibaba/index.html
 ├── ai/anthropic-openai-privacy-karp/index.html
 ├── ai/blood-ai-agents-language/index.html
+├── security/iphone-d0wnp0ur-plaud-whatsapp-privacy/index.html
 ├── robotics/1x-neo/index.html
 ├── biotech/semaglutide-uc-berkeley/index.html
 ├── assets/css/style.css
@@ -81,16 +82,19 @@ f1h-journalist/
 - `3d8dbd1` — SEO-правки, блок «Читайте также» (#8)
 - `1b5f91a` / `93e375e` — тизер Blood (#9)
 - `1dd2381` — счётчик Метрики `116826619`, цели кликов, UTM в README
+- `05a0108` — Яндекс.Метрика 116826619, цели кликов и UTM в README (#10)
+- `083a400` — SEO-тизер новогоднего аудита приватности: d0wnp0ur, Plaud и WhatsApp для Mac (issue-09)
 
 ## Текущее состояние
 
-- [x] Витрина и 6 статей
+- [x] Витрина и 7 статей
 - [x] CTA Telegram / MAX / VK без UTM
 - [x] Блок «Читайте также» на 4 статьях из PR #8
 - [x] Canonical без query
 - [x] Счётчик Метрики на всех HTML
 - [x] Цели `click_telegram`, `click_max`, `click_vk`, `click_related`
 - [x] UTM на входящих ссылках README
+- [x] Тизер `security/iphone-d0wnp0ur-plaud-whatsapp-privacy/` (issue-09)
 - [ ] Статьи Blood и Anthropic/OpenAI пока без блока «Читайте также»
 
 ## Сборка и деплой
