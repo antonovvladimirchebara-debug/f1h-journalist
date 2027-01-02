@@ -27,13 +27,14 @@
 
 ---
 
-## Главное за неделю · 30 декабря 2026
+## Главное за неделю · 2 января 2027
 
 | # | Тема | Ключевые цифры | Тизер | Ссылки |
 |:-:|------|---------------|-------|--------|
-| 1 | **Домашний гуманоид 1X NEO** | 30 кг · до 4 ч · $20 000 / $499 мес. | Первые отгрузки в Калифорнии — и одна деталь, которая меняет всё | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/?utm_source=github&utm_medium=readme&utm_campaign=1x-neo) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
-| 2 | **CES 2027 — 5 технологий** | 4 500+ экспонентов · +74% робототехника | Agentic Zone, Waymo, Digital Health Hub, локальный ИИ < 10 Вт | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/ces-2027/?utm_source=github&utm_medium=readme&utm_campaign=ces-2027) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
-| 3 | **Семаглутид +12% к жизни мышей** | 742 → 834 дня · UC Berkeley · Nature | Память и глюкоза лучше дефицита калорий — но это пока мыши | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/biotech/semaglutide-uc-berkeley/?utm_source=github&utm_medium=readme&utm_campaign=semaglutide) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 1 | **d0wnp0ur, Plaud и WhatsApp для Mac** | 449 подмен cookie · iOS 27.3.1 · 198 полей | Эксплойт Safari, инцидент облака Plaud и журнал метаданных | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/security/iphone-d0wnp0ur-plaud-whatsapp-privacy/?utm_source=github&utm_medium=readme&utm_campaign=iphone-d0wnp0ur-plaud-whatsapp-privacy) · [TG](https://t.me/F1H_journalist/35) · [MAX](https://max.ru/channel_SynthLabs/AaLXSgI3bMc) · [VK](https://vk.ru/clip869733202_456239070) |
+| 2 | **Домашний гуманоид 1X NEO** | 30 кг · до 4 ч · $20 000 / $499 мес. | Первые отгрузки в Калифорнии — и одна деталь, которая меняет всё | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/?utm_source=github&utm_medium=readme&utm_campaign=1x-neo) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 3 | **CES 2027 — 5 технологий** | 4 500+ экспонентов · +74% робототехника | Agentic Zone, Waymo, Digital Health Hub, локальный ИИ < 10 Вт | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/ces-2027/?utm_source=github&utm_medium=readme&utm_campaign=ces-2027) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 4 | **Семаглутид +12% к жизни мышей** | 742 → 834 дня · UC Berkeley · Nature | Память и глюкоза лучше дефицита калорий — но это пока мыши | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/biotech/semaglutide-uc-berkeley/?utm_source=github&utm_medium=readme&utm_campaign=semaglutide) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
 
 ---
 
