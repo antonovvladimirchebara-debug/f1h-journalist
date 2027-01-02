@@ -22,7 +22,7 @@
   <a href="https://t.me/F1H_journalist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-telegram-light.svg"><img src="assets/svg/btn-telegram-dark.svg" alt="Telegram · Synth Labs" height="56"></picture></a>&nbsp;&nbsp;
   <a href="https://max.ru/channel_SynthLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-max-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-max-light.svg"><img src="assets/svg/btn-max-dark.svg" alt="MAX · Synth Labs" height="56"></picture></a>&nbsp;&nbsp;
   <a href="https://vk.ru/journalistpro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-vk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-vk-light.svg"><img src="assets/svg/btn-vk-dark.svg" alt="VK · Synth Labs" height="56"></picture></a>&nbsp;&nbsp;
-  <a href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-pages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-pages-light.svg"><img src="assets/svg/btn-pages-dark.svg" alt="Открыть витрину" height="56"></picture></a>
+  <a href="https://antonovvladimirchebara-debug.github.io/f1h-journalist/?utm_source=github&utm_medium=readme&utm_campaign=home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-pages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-pages-light.svg"><img src="assets/svg/btn-pages-dark.svg" alt="Открыть витрину" height="56"></picture></a>
 </p>
 
 ---
@@ -31,9 +31,9 @@
 
 | # | Тема | Ключевые цифры | Тизер | Ссылки |
 |:-:|------|---------------|-------|--------|
-| 1 | **Домашний гуманоид 1X NEO** | 30 кг · до 4 ч · $20 000 / $499 мес. | Первые отгрузки в Калифорнии — и одна деталь, которая меняет всё | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
-| 2 | **CES 2027 — 5 технологий** | 4 500+ экспонентов · +74% робототехника | Agentic Zone, Waymo, Digital Health Hub, локальный ИИ < 10 Вт | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/ces-2027/) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
-| 3 | **Семаглутид +12% к жизни мышей** | 742 → 834 дня · UC Berkeley · Nature | Память и глюкоза лучше дефицита калорий — но это пока мыши | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/biotech/semaglutide-uc-berkeley/) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 1 | **Домашний гуманоид 1X NEO** | 30 кг · до 4 ч · $20 000 / $499 мес. | Первые отгрузки в Калифорнии — и одна деталь, которая меняет всё | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/robotics/1x-neo/?utm_source=github&utm_medium=readme&utm_campaign=1x-neo) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 2 | **CES 2027 — 5 технологий** | 4 500+ экспонентов · +74% робототехника | Agentic Zone, Waymo, Digital Health Hub, локальный ИИ < 10 Вт | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/ai/ces-2027/?utm_source=github&utm_medium=readme&utm_campaign=ces-2027) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
+| 3 | **Семаглутид +12% к жизни мышей** | 742 → 834 дня · UC Berkeley · Nature | Память и глюкоза лучше дефицита калорий — но это пока мыши | [Витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/biotech/semaglutide-uc-berkeley/?utm_source=github&utm_medium=readme&utm_campaign=semaglutide) · [TG](https://t.me/F1H_journalist) · [MAX](https://max.ru/channel_SynthLabs) · [VK](https://vk.ru/journalistpro) |
 
 ---
 
@@ -75,7 +75,7 @@
 
 **◆ Synth Labs | ИИ и технологии** — открытый техно-радар и SEO-витрина. Технологии будущего, которые уже меняют жизнь. Каждый день — главное об ИИ, роботах, умных авто, космосе и биотехе. Без воды и кликбейта.
 
-- **GitHub Pages:** [Интерактивная витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/) с тизерами, цифрами и сравнительными таблицами.
+- **GitHub Pages:** [Интерактивная витрина](https://antonovvladimirchebara-debug.github.io/f1h-journalist/?utm_source=github&utm_medium=readme&utm_campaign=home) с тизерами, цифрами и сравнительными таблицами.
 - **Telegram:** [Synth Labs в Telegram](https://t.me/F1H_journalist) — ежедневные новости, полные разборы, вертикальные шортсы 15–30 сек с русскими субтитрами, короткие «молнии».
 - **MAX:** [Synth Labs](https://max.ru/channel_SynthLabs) — параллельный канал с эксклюзивным контентом.
 - **VK:** [Synth Labs во ВКонтакте](https://vk.ru/journalistpro) — параллельная площадка с новостями и шортсами.

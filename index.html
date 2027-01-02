@@ -31,6 +31,23 @@
   </script>
   <script>(function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}})();</script>
   <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Yandex.Metrika counter 116826619; webvisor: false; goals: click_telegram click_max click_vk click_related -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(116826619, "init", {
+      clickmap: true,
+      trackLinks: true,
+      accurateTrackBounce: true,
+      webvisor: false
+    });
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/116826619" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
 </head>
 <body>
 
@@ -189,6 +206,45 @@
   });
   window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', update);
   update();
+})();
+</script>
+<script>
+(function () {
+  var COUNTER_ID = 116826619;
+  var RELATED_SELECTOR = '.related-posts, [data-related], .related, .related-grid, .related-card';
+
+  function closestAnchor(node) {
+    if (!node) return null;
+    if (node.nodeType !== 1) node = node.parentElement;
+    if (!node || !node.closest) return null;
+    return node.closest('a');
+  }
+
+  function goalForLink(anchor) {
+    var href = anchor.getAttribute('href') || '';
+    if (href.indexOf('t.me/F1H_journalist') !== -1) return 'click_telegram';
+    if (href.indexOf('max.ru/channel_SynthLabs') !== -1) return 'click_max';
+    if (href.indexOf('vk.ru/journalistpro') !== -1 || href.indexOf('vk.ru/') !== -1) return 'click_vk';
+    if (anchor.closest(RELATED_SELECTOR)) return 'click_related';
+    return null;
+  }
+
+  function placementForLink(anchor) {
+    if (anchor.closest('footer')) return 'footer';
+    if (anchor.closest('header, nav')) return 'header';
+    return 'cta';
+  }
+
+  document.addEventListener('click', function (event) {
+    var anchor = closestAnchor(event.target);
+    if (!anchor) return;
+    var goal = goalForLink(anchor);
+    if (!goal || typeof ym !== 'function') return;
+    ym(COUNTER_ID, 'reachGoal', goal, {
+      page: location.pathname,
+      placement: placementForLink(anchor)
+    });
+  });
 })();
 </script>
 </body>
